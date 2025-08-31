@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="JiraAPITestSuite">
+    <test name="JiraAPITests">
+        <classes>
+            <class name="com.jira.tests.JiraTests"/>
+        </classes>
+    </test>
+</suite>
